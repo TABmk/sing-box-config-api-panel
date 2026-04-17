@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+@import "$lib/css/fonts.css";
+@import "$lib/css/utils.css";
+
+@theme {
+  --font-ui: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: "Outfit", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-data: "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  --breakpoint-desktop: 1024px;
+  --breakpoint-tablet: 768px;
+
+  --height-screen-dynamic: calc(var(--vh, 1vh) * 100);
+  --min-height-screen-dynamic: calc(var(--vh, 1vh) * 100);
+
+  --color-canvas: #ffffff;
+  --color-ink: #222222;
+  --color-muted: #45515e;
+  --color-soft: #8e8e93;
+  --color-brand: #1456f0;
+  --color-brand-light: #3daeff;
+  --color-panel-border: #e5e7eb;
+  --color-panel-muted: #f8fafc;
+}
+
+:root {
+  color: var(--color-ink);
+  background: var(--color-canvas);
+  font-family: var(--font-ui);
+}
+
+html {
+  background: var(--color-canvas);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-ui);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
